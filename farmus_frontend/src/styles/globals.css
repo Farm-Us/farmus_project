@@ -1,0 +1,35 @@
+/* farmus_frontend/src/styles/globals.css */
+
+/**
+ * 전역 스타일시트
+ * 이 파일은 애플리케이션 전체에 적용되는 전역 CSS를 정의합니다.
+ * Next.js에서는 `pages/_app.tsx`에서 이 파일을 임포트하여 사용합니다.
+ */
+
+/* Pretendard 폰트 임포트 (CDN 방식) */
+/*
+ * 로고 및 모든 텍스트에 Pretendard 폰트를 적용하기 위해 외부 CDN에서 폰트를 불러옵니다.
+ * 이 방식은 폰트 파일이 프로젝트 폴더에 없어도 되지만, 인터넷 연결이 필수적입니다.
+ * 만약 오프라인 환경에서도 폰트를 사용하거나 성능 최적화가 필요하다면,
+ * 폰트 파일을 `src/assets/fonts`에 저장하고 @font-face 규칙을 사용해야 합니다.
+ */
+ @import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css');
+
+ /* Tailwind CSS 유틸리티 클래스 임포트 */
+ /*
+  * Tailwind CSS의 기본 스타일, 컴포넌트, 유틸리티 클래스를 임포트합니다.
+  * 이를 통해 HTML/JSX 코드에서 바로 스타일을 적용할 수 있습니다.
+  */
+ @tailwind base;
+ @tailwind components;
+ @tailwind utilities;
+ 
+ /* 전역 폰트 설정 */
+ /*
+  * HTML 문서의 body에 Pretendard 폰트를 기본 폰트로 적용합니다.
+  * 이렇게 설정하면 별도로 font-family를 지정하지 않은 모든 텍스트에
+  * Pretendard 폰트가 적용됩니다.
+  */
+ body {
+   font-family: 'Pretendard', sans-serif;
+ }
